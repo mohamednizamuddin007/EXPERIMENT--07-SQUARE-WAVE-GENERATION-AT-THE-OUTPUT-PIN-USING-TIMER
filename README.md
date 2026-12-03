@@ -178,10 +178,10 @@ void Error_Handler(void)
 
 ## Output screen shots of proteus  :
  
- <img width="1377" height="877" alt="image" src="https://github.com/user-attachments/assets/48e370e4-0c44-469e-9c25-292871444382" />
+ <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/d8b05253-7d78-4889-b747-8ed2507ea5a2" />
+ <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/cbe55e51-953a-4b22-8b4c-95f101e23848" />
+ <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/13aa96fd-edd8-4db2-9743-e29f5666ceca" />
 
- <img width="1372" height="868" alt="image" src="https://github.com/user-attachments/assets/3b645035-cac5-4874-8558-e1b01fa45484" />
- 
  ## CIRCUIT DIAGRAM (EXPORT THE GRAPHICS TO PDF AND ADD THE SCREEN SHOT HERE): 
  
   <img width="1048" height="856" alt="image" src="https://github.com/user-attachments/assets/6dbdd7d4-3efb-4906-be16-39a711735a79" />
